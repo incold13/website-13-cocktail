@@ -1,5 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Staatliches&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap");
 * {
   margin: 0;
   padding: 0;
@@ -9,14 +10,15 @@
 
 header {
   width: 100vw;
-  height: 36.5vh;
+  height: 32vh;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
 }
 header nav {
-  width: 95vw;
+  width: 90vw;
+  height: 27vh;
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -54,15 +56,22 @@ header nav .header_block2 .header_block2_low {
   height: 5vh;
   align-items: end;
 }
+header nav .header_block2 .header_block2_low a {
+  color: #0F0F0F;
+  text-decoration: none;
+}
+header .header_finish {
+  height: 5vh;
+}
 
 .shop {
   width: 100vw;
-  height: 100vh;
+  height: 68vh;
   background-image: url(../Home/assets/CTA\ section.png);
   background-repeat: no-repeat;
 }
 .shop .shop_block1 {
-  height: 63.5vh;
+  height: 64.8vh;
   background-color: #CD9D65;
   width: 35vw;
   display: flex;
@@ -70,9 +79,205 @@ header nav .header_block2 .header_block2_low {
   flex-direction: column;
   justify-content: center;
 }
-.shop .shop_block1 p {
+.shop .shop_block1 .shop_block_wh {
+  width: 70%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 3vw;
+}
+.shop .shop_block1 .shop_block_wh p {
   font-family: "Staatliches", sans-serif;
   font-size: 2.625rem;
-  width: 70%;
-  height: 80%;
+  width: 100%;
+}
+.shop .shop_block1 .shop_block_wh .shop_button button {
+  width: 8.5vw;
+  height: 5.7vh;
+  border-radius: 100%;
+  font-family: "Jaro", sans-serif;
+  color: #CD9D65;
+  background-color: #0F0F0F;
+  font-size: 1.625rem;
+  cursor: pointer;
+}
+
+.sect_2 {
+  width: 100vw;
+  height: 57vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.sect_2 .sect_2_wh {
+  height: 90%;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 5vh;
+}
+.sect_2 .sect_2_wh p {
+  font-family: "Staatliches", sans-serif;
+  font-size: 3.75rem;
+  width: 75%;
+}
+.sect_2 .sect_2_wh .sect_2_button {
+  width: 75%;
+  align-items: start;
+}
+.sect_2 .sect_2_wh .sect_2_button button {
+  width: 8.5vw;
+  height: 5.7vh;
+  border-radius: 100%;
+  font-family: "Jaro", sans-serif;
+  color: #0F0F0F;
+  background-color: transparent;
+  font-size: 1.625rem;
+  cursor: pointer;
+}
+
+.prima {
+  width: 100vw;
+  height: 100vh;
+  background-image: url(../Home/assets/Featured\ product.png);
+  background-position: center;
+}
+.prima .prima_wh {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  flex-direction: column;
+  height: 84%;
+  color: #FFFFFF;
+}
+.prima .prima_wh .prima_wh_text {
+  width: 31%;
+}
+.prima .prima_wh .prima_wh_text .prime_text1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 6.5vw;
+  height: 4.7vh;
+  background-color: transparent;
+  border-radius: 100%;
+  border: 1px #FFFFFF solid;
+  font-size: 2.2rem;
+  font-family: "Staatliches", sans-serif;
+}
+.prima .prima_wh .prima_wh_text .prime_text2 {
+  font-size: 9.375rem;
+  font-family: "Staatliches", sans-serif;
+  line-height: 90%;
+}
+.prima .prima_wh .prima_wh_text .prime_text3 {
+  text-align: center;
+  font-size: 1.875rem;
+  font-family: "Staatliches", sans-serif;
+}
+
+.lava {
+  width: 100vw;
+  height: 57vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #CD9D65;
+}
+.lava .lava_wh {
+  width: 90%;
+  height: 90%;
+}
+.lava .lava_wh p {
+  font-size: 9.375rem;
+  font-family: "Staatliches", sans-serif;
+  color: #613B0F;
+  line-height: 80%;
+}
+.lava .lava_wh .lava_text1 {
+  line-height: 80%;
+  color: #000000;
+}
+
+.exp {
+  width: 100vw;
+  height: 69.2vh;
+}
+.exp .exp_wh {
+  display: flex;
+  flex-direction: row;
+  gap: 9vw;
+}
+.exp .exp_wh .exp_text {
+  width: 50vw;
+  height: 69vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.exp .exp_wh .exp_text .exp_text_wh {
+  width: 80%;
+  height: 95%;
+}
+.exp .exp_wh .exp_text .exp_text_wh p {
+  width: 75%;
+  height: 95%;
+  font-size: 2.625rem;
+  font-family: "Staatliches", sans-serif;
+}
+
+footer {
+  width: 100vw;
+  height: 55vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #CD9D65;
+}
+footer .footer_all {
+  width: 95%;
+  height: 82%;
+  display: flex;
+  flex-direction: column;
+  gap: 8vh;
+}
+footer .footer_all .footer_4p {
+  display: flex;
+  flex-direction: column;
+  gap: 1vh;
+}
+footer .footer_all .footer_4p .footer_one_row {
+  display: flex;
+  align-items: end;
+  gap: 48.2vw;
+  height: 7vh;
+}
+footer .footer_all .footer_4p .footer_one_row p {
+  font-family: "Jaro", sans-serif;
+  font-size: 1.625rem;
+}
+footer .footer_all .footer_4p .footer_two_row {
+  display: flex;
+  align-items: center;
+  gap: 52.7vw;
+}
+footer .footer_all .footer_4p .footer_two_row p {
+  font-family: "Jaro", sans-serif;
+  font-size: 1.625rem;
+}
+footer .footer_all .footer_end .footer_text1 {
+  line-height: 95%;
+  font-size: 15rem;
+  font-family: "Jaro", sans-serif;
+}
+footer .footer_all .footer_end .footer_text2 {
+  font-size: 0.875rem;
+  font-family: "Geist", sans-serif;
+}
+footer .footer_end_img {
+  display: flex;
+  align-items: end;
+  height: 10vh;
 }/*# sourceMappingURL=style.css.map */
