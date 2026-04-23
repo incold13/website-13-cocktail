@@ -25,6 +25,10 @@ header {
         align-items: center;
         justify-content: space-between;
         .header_block1 {
+            a {
+                text-decoration: none;
+                color: #000000;
+            }
             .header_text_main {
                 font-family: "Jaro", sans-serif;
                 font-size: 15rem;
