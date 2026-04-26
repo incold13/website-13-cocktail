@@ -22,7 +22,10 @@ header {
         flex-direction: row;
         align-items: center;
         justify-content: space-between;
-        
+        a {
+            text-decoration: none;
+            color: black;
+        }
         .header_text {
             font-size: 3.375rem;
             font-family: "Jaro", sans-serif;
@@ -61,5 +64,207 @@ header {
             font-family: "Staatliches", sans-serif;
         }
     }
+}
+.about_grid_sect {
+    width: 100vw;
+    height: 200vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    .text_block {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        font-family: "Geist", sans-serif;
+    }
+    .recognition {
+        background-color: #CD9D65;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        .rec_list {
+            width: 90%;
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            .rec_header {
+                font-family: "Geist", sans-serif;
+                font-size: 1rem;
+                font-weight: bold;
+                height: 13vh;
+                display: flex;
+                align-items: center;
+            }
+            .award_item {
+                display: flex;
+                align-items: center;
+                gap: 2vw;
+                height: 8vh;
+                border-bottom: 1px solid black;
+                font-family: "Staatliches", sans-serif;
+                font-size: 1.875rem;
 
+                span { 
+                    font-family: "Geist", sans-serif;
+                    font-size: 1rem; 
+                    font-weight: bold; 
+                }
+            }
+        }
+    }
+    .image_block {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .founder_label {
+            color: white;
+            position: absolute;
+            bottom: 0vh;
+            left: 6vw;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            height: 27vh;
+            justify-content: center;
+            background-color: rgba(0, 0, 0, 0.8);
+            width: 75%;
+            border-radius: 16px;
+            .founder_all {
+                display: flex;
+                align-items: start;
+                justify-content: start;
+                width: 95%;
+                .founder_tag {
+                    width: 8.5vw;
+                    height: 4.7vh;
+                    border-radius: 100%;
+                    font-family: "Geist", sans-serif;
+                    color: #ffffff;
+                    background-color: transparent;
+                    font-size: 1.718rem;
+                    cursor: pointer;
+                    border: 1px solid white;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+            }
+
+            h2 { 
+                font-family: "Staatliches", sans-serif; 
+                font-size: 9.375rem;
+                letter-spacing: 1%;
+            }
+        }
+    }
+    .contacts {
+        background-color: black;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        .contact_content {
+            width: 90%;
+            height: 90%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            .contact_info {
+                display: flex;
+                flex-direction: column;
+                gap: 3vh;
+                font-family: "Geist", sans-serif;
+                font-size: 1rem; 
+                font-weight: bold; 
+                .info_row {
+                    display: flex;
+                    justify-content: space-between;
+                    font-family: "Staatliches", sans-serif;
+                    font-size: 1.875rem;
+                    font-weight: 100;
+                }
+            }
+            .est_text {
+                font-family: "Staatliches", sans-serif;
+                font-size: 10rem;
+                letter-spacing: 1%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                .est_hr {
+                    width: 100%;
+                }
+            }
+        }
+    }
+}
+footer {
+    width: 100vw;
+    height: 55vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #ffffff;
+    a {
+        text-decoration: none;
+        color: black;
+    }
+    .footer_all {
+        width: 95%;
+        height: 82%;
+        display: flex;
+        flex-direction: column;
+        gap: 8vh;
+        .footer_4p {
+            display: flex;
+            flex-direction: column;
+            gap: 1vh;
+            .footer_one_row {
+                display: flex;
+                align-items: end;
+                gap: 48.2vw;
+                height: 7vh;
+                p {
+                    font-family: "Jaro", sans-serif;
+                    font-size: 1.625rem;
+                }
+            }
+            .footer_two_row {
+                display: flex;
+                align-items: center;
+                gap: 52.7vw;
+                p {
+                    font-family: "Jaro", sans-serif;
+                    font-size: 1.625rem;
+                }
+            }
+        }
+        .footer_end {
+
+            .footer_text1 {
+                line-height: 95%;
+                font-size: 15rem;
+                font-family: "Jaro", sans-serif;
+            }
+            .footer_text2 {
+                font-size: 0.875rem;
+                font-family: "Geist", sans-serif;
+            }
+        }
+    }
+    .footer_end_img {
+        display: flex;
+        align-items: end;
+        height: 10vh;
+    }
 }

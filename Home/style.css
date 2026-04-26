@@ -181,6 +181,63 @@ header .header_finish {
   font-family: "Staatliches", sans-serif;
 }
 
+.products_sect {
+  width: 100vw;
+  height: 215vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.products_sect .products {
+  width: 80vw;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 10vh;
+}
+.products_sect .products .card {
+  width: 38vw;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5vh;
+}
+.products_sect .products .card .card_img_wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1/1.1;
+}
+.products_sect .products .card .card_img_wrap img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.products_sect .products .card .card_img_wrap .card_title {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  color: white;
+  font-family: "Staatliches", sans-serif;
+  font-size: 3.5rem;
+}
+.products_sect .products .card .card_info {
+  display: flex;
+  flex-direction: column;
+  gap: 4.5vh;
+}
+.products_sect .products .card .card_info .card_desc {
+  font-family: "Staatliches", sans-serif;
+  font-size: 1.25rem;
+  width: 100%;
+}
+.products_sect .products .card .card_info a {
+  text-decoration: none;
+  color: black;
+  font-family: "Staatliches", sans-serif;
+  font-size: 1.25rem;
+  width: 100%;
+}
+
 .lava {
   width: 100vw;
   height: 57vh;
@@ -239,6 +296,10 @@ footer {
   justify-content: center;
   flex-direction: column;
   background-color: #CD9D65;
+}
+footer a {
+  text-decoration: none;
+  color: black;
 }
 footer .footer_all {
   width: 95%;

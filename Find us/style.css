@@ -1,0 +1,149 @@
+@import url("https://fonts.googleapis.com/css2?family=Staatliches&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+header {
+  width: 100vw;
+  height: 7vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+header nav {
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+header nav a {
+  text-decoration: none;
+  color: black;
+}
+header nav .header_text {
+  font-size: 3.375rem;
+  font-family: "Jaro", sans-serif;
+}
+header nav .header_text3 {
+  font-size: 1.625rem;
+  display: flex;
+  gap: 3vw;
+  font-family: "Jaro", sans-serif;
+}
+
+.stockists_sect {
+  width: 100vw;
+  height: 100vh;
+  background-image: url("../Find us/assets/Main.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.stockists_sect .stock_card {
+  background-color: #FFFFFF;
+  width: 65vw;
+  height: 55vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8vh;
+}
+.stockists_sect .stock_card .card_title {
+  font-family: "Geist", sans-serif;
+  font-weight: 900;
+  font-size: 1.1rem;
+}
+.stockists_sect .stock_card .stock_list {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+}
+.stockists_sect .stock_card .stock_list .stock_item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid black;
+  height: 12vh;
+  align-items: center;
+  font-family: "Geist", sans-serif;
+}
+.stockists_sect .stock_card .stock_list .stock_item .region {
+  font-weight: 900;
+  font-size: 1rem;
+  font-family: "Geist", sans-serif;
+}
+.stockists_sect .stock_card .stock_list .stock_item .details {
+  font-family: "Geist", sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5vh;
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+footer {
+  width: 100vw;
+  height: 55vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #ffffff;
+}
+footer a {
+  text-decoration: none;
+  color: black;
+}
+footer .footer_all {
+  width: 95%;
+  height: 82%;
+  display: flex;
+  flex-direction: column;
+  gap: 8vh;
+}
+footer .footer_all .footer_4p {
+  display: flex;
+  flex-direction: column;
+  gap: 1vh;
+}
+footer .footer_all .footer_4p .footer_one_row {
+  display: flex;
+  align-items: end;
+  gap: 48.2vw;
+  height: 7vh;
+}
+footer .footer_all .footer_4p .footer_one_row p {
+  font-family: "Jaro", sans-serif;
+  font-size: 1.625rem;
+}
+footer .footer_all .footer_4p .footer_two_row {
+  display: flex;
+  align-items: center;
+  gap: 52.7vw;
+}
+footer .footer_all .footer_4p .footer_two_row p {
+  font-family: "Jaro", sans-serif;
+  font-size: 1.625rem;
+}
+footer .footer_all .footer_end .footer_text1 {
+  line-height: 95%;
+  font-size: 15rem;
+  font-family: "Jaro", sans-serif;
+}
+footer .footer_all .footer_end .footer_text2 {
+  font-size: 0.875rem;
+  font-family: "Geist", sans-serif;
+}
+footer .footer_end_img {
+  display: flex;
+  align-items: end;
+  height: 10vh;
+}/*# sourceMappingURL=style.css.map */
